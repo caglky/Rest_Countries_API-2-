@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rest Counties API</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alata&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="rc-header">
+        <div class="nav-title"><b>Where in the world?</b></div>
+        <div class="dark-mode">Dark Mode</div>        
+    </header>
+    <main class="rc-main">
+        <div class="resArea">
+            <div class="research">
+                <input id= "search" type="text" placeholder="Search for a country...">
+                <div id="suggestion" class ="suggestion"></div>
+            </div>
+            <select id="regionSelect" class="filter">
+                <option value="">Filter by Region</option>
+                <option value="Africa">Africa</option>
+                <option value="Americas">America</option>
+                <option value="Asia">Asia</option>
+                <option value="Europe">Europe</option>
+                <option value="Oceania">Oceania</option>
+            </select>
+        </div>
+        <div class="cards" id="cards"></div>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
